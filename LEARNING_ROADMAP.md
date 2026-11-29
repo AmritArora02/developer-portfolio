@@ -1,4 +1,4 @@
-# Learning Roadmap – Your Name
+# Learning Roadmap – Amrit Arora
 
 ## Starting Point
 - Python: 2 | Linux: 1 | Git: 2 | DSA: 1 | DB: 1 | Web: 2
